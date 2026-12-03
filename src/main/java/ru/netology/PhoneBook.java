@@ -17,10 +17,13 @@ public class PhoneBook {
         return nameToNumber.size();
     }
     public String findByNumber(String number) {
-        return numberToName.get(number);   // O(1), без полного перебора
+        return numberToName.get(number);
     }
 
     public String findByName(String name) {
-        return nameToNumber.get(name);     // O(log n), без полного перебора
+        return nameToNumber.get(name);
+    }
+    public void printAllNames() {
+
     }
 }
