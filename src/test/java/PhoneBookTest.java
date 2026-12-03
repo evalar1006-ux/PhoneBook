@@ -41,4 +41,14 @@ public class PhoneBookTest {
     void findByNumberReturnsNullForUnknownNumber() {
         assertNull(phoneBook.findByNumber("000"));
     }
+    @Test
+    void findByNameReturnsNumber() {
+        phoneBook.add("Alice", "123");
+        assertEquals("123", phoneBook.findByName("Alice"));
+    }
+
+    @Test
+    void findByNameReturnsNullForUnknownName() {
+        assertNull(phoneBook.findByName("Unknown"));
+    }
 }
