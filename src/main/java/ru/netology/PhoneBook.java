@@ -1,3 +1,5 @@
+package ru.netology;
+
 import java.util.HashMap;
 import java.util.Map;
 import java.util.TreeMap;
@@ -15,6 +17,7 @@ public class PhoneBook {
         return nameToNumber.size();
     }
     public String findByNumber(String number) {
-        return null;
+        return numberToName.get(number);   // O(1), без полного перебора
     }
+
 }

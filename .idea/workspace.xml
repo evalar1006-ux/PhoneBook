@@ -4,13 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0ae3259a-613f-4c5a-8ee6-6a14a6210606" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    <list default="true" id="0ae3259a-613f-4c5a-8ee6-6a14a6210606" name="Changes" comment="commit -m &quot;add implemented&quot;">
       <change beforePath="$PROJECT_DIR$/src/main/java/ru/netology/PhoneBook.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/netology/PhoneBook.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/PhoneBookTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/PhoneBookTest.java" afterDir="false" />
     </list>
@@ -44,8 +38,10 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "onboarding.tips.debug.path": "C:/Users/Lenovo/IdeaProjects/PhoneBook/src/main/java/ru/netology/Main.java"
@@ -59,7 +55,38 @@
       <option name="presentableId" value="Default" />
       <updated>1796323665183</updated>
     </task>
+    <task id="LOCAL-00001" summary="commit -m &quot;Initial commit&quot;">
+      <option name="closed" value="true" />
+      <created>1796324073672</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796324073672</updated>
+    </task>
+    <task id="LOCAL-00002" summary="commit -m &quot;Stub and tests for add&quot;">
+      <option name="closed" value="true" />
+      <created>1796324188681</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796324188681</updated>
+    </task>
+    <task id="LOCAL-00003" summary="commit -m &quot;add implemented&quot;">
+      <option name="closed" value="true" />
+      <created>1796324245346</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796324245346</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="commit -m &quot;Initial commit&quot;" />
+    <MESSAGE value="commit -m &quot;Stub and tests for add&quot;" />
+    <MESSAGE value="commit -m &quot;add implemented&quot;" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit -m &quot;add implemented&quot;" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
