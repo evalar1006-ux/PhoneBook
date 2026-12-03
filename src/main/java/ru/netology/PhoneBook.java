@@ -21,7 +21,7 @@ public class PhoneBook {
         return null;
     }
     public String findByName(String name) {
-        return null;
+        return nameToNumber.get(name);     // O(log n), без полного перебора
     }
 
 }
