@@ -23,5 +23,8 @@ public class PhoneBook {
     public String findByName(String name) {
         return nameToNumber.get(name);     // O(log n), без полного перебора
     }
+    public void printAllNames() {
+        // пусто
+    }
 
 }

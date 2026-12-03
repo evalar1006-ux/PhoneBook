@@ -3,6 +3,9 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import ru.netology.PhoneBook;
 
+import java.io.ByteArrayOutputStream;
+import java.io.PrintStream;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 public class PhoneBookTest {
@@ -50,5 +53,19 @@ public class PhoneBookTest {
     @Test
     void findByNameReturnsNullForUnknownName() {
         assertNull(phoneBook.findByName("Unknown"));
+    }
+    @Test
+    void printAllNamesPrintsInAlphabeticalOrder() {
+        phoneBook.add("Carol", "3");
+        phoneBook.add("Alice", "1");
+        phoneBook.add("Bob", "2");
+
+        ByteArrayOutputStream out = new ByteArrayOutputStream();
+        System.setOut(new PrintStream(out));
+        phoneBook.printAllNames();
+        System.setOut(System.out);
+
+        String result = out.toString().replace("\r\n", "\n").trim();
+        assertEquals("Alice\nBob\nCarol", result);
     }
 }
