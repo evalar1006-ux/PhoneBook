@@ -30,4 +30,15 @@ public class PhoneBookTest {
         phoneBook.add("Alice", "123");
         assertEquals(1, phoneBook.add("Alice", "999"));
     }
+    // добавляем в PhoneBookTest
+    @Test
+    void findByNumberReturnsName() {
+        phoneBook.add("Alice", "123");
+        assertEquals("Alice", phoneBook.findByNumber("123"));
+    }
+
+    @Test
+    void findByNumberReturnsNullForUnknownNumber() {
+        assertNull(phoneBook.findByNumber("000"));
+    }
 }
