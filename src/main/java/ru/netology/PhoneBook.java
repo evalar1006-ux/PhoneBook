@@ -24,6 +24,8 @@ public class PhoneBook {
         return nameToNumber.get(name);
     }
     public void printAllNames() {
-
+        for (String name : nameToNumber.keySet()) {
+            System.out.println(name);
+        }
     }
 }
