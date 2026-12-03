@@ -24,7 +24,10 @@ public class PhoneBook {
         return nameToNumber.get(name);     // O(log n), без полного перебора
     }
     public void printAllNames() {
-        // пусто
+
+        for (String name : nameToNumber.keySet()) {
+            System.out.println(name);
+        }
     }
 
 }
