@@ -1,4 +1,3 @@
-
 import java.util.HashMap;
 import java.util.Map;
 import java.util.TreeMap;
@@ -14,5 +13,8 @@ public class PhoneBook {
         nameToNumber.put(name, number);
         numberToName.put(number, name);
         return nameToNumber.size();
+    }
+    public String findByNumber(String number) {
+        return null;
     }
 }
